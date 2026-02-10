@@ -7,7 +7,7 @@ FocusFlow is a simple FastAPI-based task management app that allows users to:
 - View today’s tasks  
 - See simple stats  
 - Clear all tasks
-
+```
 focusflow/
 ├─ .gitignore # Git ignore file
 ├─ requirements.txt # Python dependencies
@@ -26,7 +26,7 @@ focusflow/
 │ ├─ init.py
 │ ├─ test_facade.py # Unit tests for facade logic
 │ └─ test_api.py # Integration tests for API endpoints
-
+```
 ## Installation
 
 1. Clone the repository:
